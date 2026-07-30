@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#game-container canvas {
+  display: block;
+  margin: 0 auto;
+}
